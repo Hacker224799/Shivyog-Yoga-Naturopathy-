@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shivyog Yoga & Naturopathy Center</title>
+<style>
+:root {
+    --primary-color: #5D737E;
+    --accent-color: #D4A373;
+    --text-color: #333;
+    --white: #ffffff;
+}
+
+* {margin:0; padding:0; box-sizing:border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;}
+body {background-color: var(--white); color: var(--text-color); line-height:1.6;}
+
+/* Navigation */
+nav {background: var(--white); padding:1rem 5%; display:flex; justify-content:space-between; align-items:center; box-shadow:0 2px 5px rgba(0,0,0,0.05); position:sticky; top:0; z-index:1000;}
+.nav-logo {font-size:1.5rem; font-weight:bold; color: var(--primary-color); text-transform:uppercase; letter-spacing:2px;}
+.nav-links a {text-decoration:none; color: var(--text-color); margin-left:2rem; font-weight:500; transition:0.3s;}
+.nav-links a:hover {color: var(--accent-color);}
+.btn-register {background-color: var(--primary-color); color: var(--white); padding:0.5rem 1.5rem; border-radius:25px; text-decoration:none; transition:0.3s;}
+.btn-register:hover {background-color: var(--accent-color);}
+
+/* Hero */
+.hero {height:80vh; background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('https://images.unsplash.com/photo-1545205597-3d9d02c29597?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80') no-repeat center/cover; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; color: var(--white); padding:0 1rem;}
+.hero h1 {font-size:3.5rem; margin-bottom:1rem;}
+.hero p {font-size:1.2rem; margin-bottom:2rem; max-width:600px;}
+
+/* Sections */
+.section {padding:4rem 5%;}
+.section:nth-child(even) {background-color:#f7f7f7;}
+.section-title {text-align:center; margin-bottom:3rem; color:var(--primary-color);}
+
+/* Classes / Programs */
+.classes-grid {display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:2rem;}
+.class-card {background: var(--white); border-radius:10px; overflow:hidden; box-shadow:0 4px 10px rgba(0,0,0,0.1); transition:0.3s;}
+.class-card:hover {transform:translateY(-5px);}
+.class-img {height:200px; background-color:#ddd; background-size:cover; background-position:center;}
+.class-content {padding:1.5rem;}
+.class-content h3 {color: var(--primary-color); margin-bottom:0.5rem;}
+
+/* Schedule */
+.schedule-container {overflow-x:auto;}
+table {width:100%; border-collapse:collapse; background: var(--white); box-shadow:0 4px 10px rgba(0,0,0,0.05);}
+th, td {padding:1rem; text-align:center; border-bottom:1px solid #eee;}
+th {background-color: var(--primary-color); color: var(--white);}
+
+/* Registration Form */
+form {background: var(--white); padding:2rem; border-radius:8px; max-width:500px; margin:0 auto; box-shadow:0 4px 10px rgba(0,0,0,0.1);}
+form input, form select {width:100%; padding:0.6rem; margin-bottom:1rem; border-radius:5px; border:1px solid #ccc;}
+form button {width:100%; padding:0.7rem; background-color: var(--primary-color); color:var(--white); border:none; border-radius:5px; cursor:pointer;}
+
+/* Contact */
+.contact-container {display:flex; flex-wrap:wrap; gap:2rem;}
+.contact-info, .map-container {flex:1; min-width:300px;}
+.map-container iframe {width:100%; height:400px; border:0; border-radius:10px;}
+
+/* Footer */
+footer {background-color: var(--primary-color); color:var(--white); text-align:center; padding:2rem; margin-top:2rem;}
+
+/* Responsive */
+@media(max-width:768px){.nav-links {display:none;} .hero h1{font-size:2.5rem;} .hero p{font-size:1rem;}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-logo">Shivyog Yoga</div>
+  <div class="nav-links">
+    <a href="#about">About</a>
+    <a href="#classes">Classes</a>
+    <a href="#schedule">Schedule</a>
+    <a href="#register" class="btn-register">Join Now</a>
+  </div>
+</nav>
+
+<section class="hero">
+  <h1>Reconnect with Your Body & Mind</h1>
+  <p>Join Shivyog Yoga & Naturopathy Center on Mukti Dham Road, Shivpuri, and embrace a healthy lifestyle.</p>
+  <a href="#register" class="btn-register" style="background-color: var(--accent-color);">Register Today</a>
+</section>
+
+<section id="about" class="section">
+  <h2 class="section-title">Welcome to Shivyog Yoga Center</h2>
+  <p style="text-align:center; max-width:800px; margin:0 auto;">For over 6 years, Shivyog Yoga Center has been helping people improve their wellness through yoga and naturopathy. Our programs are designed for beginners and experienced practitioners alike, focusing on posture, breathing, and mindfulness.</p>
+</section>
+
+<section id="classes" class="section">
+  <h2 class="section-title">Our Classes</h2>
+  <div class="classes-grid">
+    <div class="class-card">
+      <div class="class-img" style="background-image:url('https://images.unsplash.com/photo-1599447421405-0c1a1141623d?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80');"></div>
+      <div class="class-content"><h3>Hatha Yoga</h3><p>Focus on basic postures and breathing techniques. Ideal for beginners.</p></div>
+    </div>
+    <div class="class-card">
+      <div class="class-img" style="background-image:url('https://images.unsplash.com/photo-1506126613408-eca07ce68773?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80');"></div>
+      <div class="class-content"><h3>Vinyasa Flow</h3><p>Dynamic practice linking breath with movement to build strength and flexibility.</p></div>
+    </div>
+    <div class="class-card">
+      <div class="class-img" style="background-image:url('https://images.unsplash.com/photo-1512438248247-f0f2a5a8b7f0?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80');"></div>
+      <div class="class-content"><h3>Meditation</h3><p>Guided sessions to clear your mind, reduce stress, and find inner peace.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="schedule" class="section">
+  <h2 class="section-title">Weekly Schedule</h2>
+  <div class="schedule-container">
+    <table>
+      <thead><tr><th>Time</th><th>Monday</th><th>Wednesday</th><th>Friday</th></tr></thead>
+      <tbody>
+        <tr><td>7:00 AM</td><td>Morning Flow</td><td>Morning Flow</td><td>Meditation</td></tr>
+        <tr><td>6:00 PM</td><td>Vinyasa Power</td><td>Yin Yoga</td><td>Vinyasa Flow</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="register" class="section">
+  <h2 class="section-title">Register Now</h2>
+  <form onsubmit="alert('Thanks for registration! We will contact you soon.'); return false;">
+    <input type="text" placeholder="Full Name" required>
+    <input type="tel" placeholder="Phone Number" required>
+    <input type="email" placeholder="Email (optional)">
+    <select required>
+      <option value="">Select Class</option>
+      <option>Hatha Yoga</option>
+      <option>Vinyasa Flow</option>
+      <option>Meditation</option>
+    </select>
+    <button type="submit">Join Now</button>
+  </form>
+</section>
+
+<section id="contact" class="section">
+  <h2 class="section-title">Find Us</h2>
+  <div class="contact-container">
+    <div class="contact-info">
+      <h3>Contact Details</h3>
+      <p><strong>Address:</strong><br>Mukti Dham Road, Shivpuri</p>
+      <p><strong>Phone:</strong><br>+91-XXXXXXXXXX</p>
+      <p><strong>Email:</strong><br>info@shivyogyoga.com</p>
+      <p><strong>Hours:</strong><br>Mon-Fri: 6am-9pm<br>Sat-Sun: 8am-6pm</p>
+    </div>
+    <div class="map-container">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3770.0!2d77.667!3d25.433!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjXCsDI2JzQxLjQiTiA3N8KwNDAnMTUuOCJF!5e0!3m2!1sen!2sin!4v1600000000000" allowfullscreen="" loading="lazy"></iframe>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>&copy; 2026 Shivyog Yoga & Naturopathy Center. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
